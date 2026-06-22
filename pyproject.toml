@@ -31,8 +31,8 @@ autogen       = ["pyautogen>=0.3"]
 mcp           = ["mcp>=1.0", "uvicorn>=0.30"]
 
 # Backends
-localfiles    = ["pymupdf>=1.24", "pathspec>=0.12", "xxhash>=3.4"]    # Phase 2
-code          = ["tree-sitter>=0.22", "pathspec>=0.12"]                # Phase 5
+localfiles    = ["pymupdf>=1.24", "pathspec>=1.1.1", "xxhash>=3.4"]    # Phase 2
+code          = ["tree-sitter>=0.22", "pathspec>=1.1.1"]                # Phase 5
 code-embed    = ["fastembed>=0.3", "numpy>=1.26"]                      # Phase 5 optional re-rank
 exa           = ["exa-py>=1.0"]                                        # Phase 9
 web-fetch     = ["trafilatura>=1.7", "tiktoken>=0.7"]                  # Phase 9 fetch=True mode
